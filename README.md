@@ -6,11 +6,25 @@
 
 ### [Open Unscripted Research](https://rununscripted.com/Hackathon)
 
-No signup, trial, or card needed. The hackathon demo offers a limited number of live experiments per browser.
+The hackathon demo offers a limited number of live experiments per browser.
 
 Unscripted Research helps people test ideas about code, data, and images without writing the experiment themselves. Our philosophy is simple:
 
 > The simplification of technicality for the masses.
+
+## See how Research works
+
+### 1. Share an assumption
+
+Describe what you want to test, or choose an example to get started.
+
+![Unscripted Research's starting screen with an assumption input and example topics](assets/research-start.png)
+
+### 2. See what the experiment found
+
+Research returns a verdict and measured results you can explore. This WebP test was partly supported: 3 of 6 images met the targets, with a combined file size reduction of 19.8%. Research and testing took 29 seconds in this run. These results apply to this test set.
+
+![A completed Research experiment showing its verdict, measurements, and PNG-to-WebP image comparison](assets/research-results.png)
 
 ## Try an assumption
 
@@ -41,6 +55,6 @@ Results apply to the data and conditions tested. Generated data is identified, f
 
 We built Research for the **MomenTUM Hackathon** as a new feature of the existing Unscripted product.
 
-**This repository contains documentation and the live demo link only. The application source code remains private.** Experiment code available through the demo describes individual tests, not the application's source code.
+**This repository contains documentation, screenshots, and the live demo link only. The application source code remains private.** Experiment code available through the demo describes individual tests, not the application's source code.
 
 Learn more about Unscripted at [rununscripted.com](https://rununscripted.com).
