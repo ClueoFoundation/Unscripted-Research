@@ -8,7 +8,11 @@
 
 The hackathon demo offers a limited number of live experiments per browser.
 
-Unscripted Research helps people test ideas about code, data, and images without writing the experiment themselves. Our philosophy is simple:
+Unscripted Research helps people test ideas about code, data, and images without writing the experiment themselves.
+
+**Built for everyday people.** You don’t need a technical background to use Research or understand its results. Describe your idea in your own words. Research handles the technical work and explains what it found in plain language, with visual comparisons you can explore.
+
+Our philosophy is simple:
 
 > The simplification of technicality for the masses.
 
